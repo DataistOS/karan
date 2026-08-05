@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "TaxonomyMetadata",
+  "type": "object",
+  "properties": {
+    "id": { "type": "string" },
+    "name": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string" },
+        "fa": { "type": "string" }
+      },
+      "required": ["en", "fa"]
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string" },
+        "fa": { "type": "string" }
+      },
+      "required": ["en", "fa"]
+    },
+    "version": { "type": "string" },
+    "maintainer": { "type": "string" }
+  },
+  "required": ["id", "name", "description", "version"]
+}
