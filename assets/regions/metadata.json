@@ -1,0 +1,12 @@
+{
+  "cities": [
+    {
+      "id": "estahban",
+      "name": "Estahban",
+      "fa_name": "استهبان",
+      "province": "Fars",
+      "timezone": "Asia/Tehran",
+      "path": "regions/estahban"
+    }
+  ]
+}

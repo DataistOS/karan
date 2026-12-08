@@ -1,0 +1,38 @@
+# General Section (Metadata)
+name: karan
+homepage: https://karan.dataist.ir/
+description: "Karan: Business Registry - Single Source of Truth for Businesses"
+issue_tracker: https://github.com/DataistOS/karan/issues
+documentation: https://dpic.dataist.ir/heuristic/_source/category/tools/karan.html
+version: 0.2.0+1
+publish_to: 'none'
+
+# Environment
+environment:
+  sdk: ^3.8.1
+
+# Dependencies
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+# Development Dependencies
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linter / Code Style
+  flutter_lints: ^5.0.0
+
+# Flutter specific configurations
+flutter:
+  uses-material-design: true
+
+  # Assets & Resources
+  assets:
+    - assets/taxonomies/
+    - assets/regions/
+    - assets/schemas/

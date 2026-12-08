@@ -1,22 +1,65 @@
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# Editor directories and files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Temporary and log files
+# Miscellaneous
+*.class
 *.log
+*.pyc
+*.swp
+.cache
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+.vscode/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
 .tmp/
-tmp/
-dist/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
 build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+android/**/gradle-wrapper.jar
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+
+# iOS/OSX related
+ios/**/podhelper.rb
+ios/Flutter/ephemeral
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/PluginRegistrant/
+ios/Flutter/unit_test_assets/
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner.xcworkspace/xcuserdata/
+macos/Flutter/ephemeral
+macos/Pods/
+macos/Runner/GeneratedPluginRegistrant.*
+
+# Linux/Windows/Web related
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
